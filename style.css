@@ -1,0 +1,63 @@
+body {
+    font-family: sans-serif;
+    background-color: #1a1a2e; /* Example dark background color */
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.timer-container {
+    background-color: #0f0f1e; /* Example darker background color */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 300px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.timer-display {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 2px solid #FF6B6B; /* Example primary color */
+    border-radius: 10px;
+}
+
+.function-buttons {
+    display: flex;
+    justify-content: space-around;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+#start-btn {
+    background-color: #4ECDC4; /* Example secondary color */
+}
+
+#stop-btn {
+    background-color: #FF6B6B; /* Example primary color */
+}
+
+#reset-btn {
+    background-color: #45B7D1; /* Example accent color */
+}
